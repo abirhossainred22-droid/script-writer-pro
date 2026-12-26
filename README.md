@@ -42,3 +42,7 @@ It's only text, with no programs to run. Claude can make mistakes, so check impo
 ## Credits
 
 Based on ideas from Kallaway, Philipp Humm, Tim Runia, Seo Brothers and FXJ Studio ([sources](script-writer-pro/SKILL.md#sources)). Not affiliated with them or with Anthropic.
+
+## License
+
+[MIT](LICENSE): free to use, change and share. It covers this project's own work, not the original creators' material.
